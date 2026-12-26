@@ -28,6 +28,7 @@ jobs:
         working-directory: taskflow
         run: mvn clean package -DskipTests
 
+ 
   frontend:
     name: Frontend Build
     runs-on: ubuntu-latest
@@ -42,9 +43,10 @@ jobs:
           node-version: '22'
 
       - name: Install dependencies
-        working-directory: taskflow_Agentic AI
+        working-directory: TaskFlow_Agentic_AI/taskflow_frontend
         run: npm ci
 
       - name: Build React frontend
-        working-directory: taskflow_Agentic AI
+        working-directory: TaskFlow_Agentic_AI/taskflow_frontend
         run: npm run build
+
