@@ -1,0 +1,5 @@
+taskflow/src/main/resources/application.properties
+
+**/target/
+**/node_modules/
+**/dist/
